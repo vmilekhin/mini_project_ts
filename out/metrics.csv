@@ -1,0 +1,7 @@
+model,MAE,RMSE,MAPE
+Linear Regression,14.934,18.42,3.312
+Random Forest,35.232,47.952,7.239
+Seasonal Naive,47.583,49.987,10.523
+Gradient Boosting,55.24,71.788,11.077
+"ARIMA(2,1,2)",69.105,90.704,13.779
+Naive,115.25,137.329,23.577

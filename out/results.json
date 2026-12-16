@@ -1,0 +1,48 @@
+{
+  "dataset": "AirPassengers",
+  "n_total": 144,
+  "n_train": 120,
+  "n_test": 24,
+  "start": "1949-01-01",
+  "end": "1960-12-01",
+  "adf_stat": 0.8153688792060456,
+  "adf_pvalue": 0.991880243437641,
+  "results": [
+    {
+      "model": "Naive",
+      "MAE": 115.25,
+      "RMSE": 137.329,
+      "MAPE": 23.577
+    },
+    {
+      "model": "Seasonal Naive",
+      "MAE": 47.583,
+      "RMSE": 49.987,
+      "MAPE": 10.523
+    },
+    {
+      "model": "ARIMA(2,1,2)",
+      "MAE": 69.105,
+      "RMSE": 90.704,
+      "MAPE": 13.779
+    },
+    {
+      "model": "Linear Regression",
+      "MAE": 14.934,
+      "RMSE": 18.42,
+      "MAPE": 3.312
+    },
+    {
+      "model": "Random Forest",
+      "MAE": 35.232,
+      "RMSE": 47.952,
+      "MAPE": 7.239
+    },
+    {
+      "model": "Gradient Boosting",
+      "MAE": 55.24,
+      "RMSE": 71.788,
+      "MAPE": 11.077
+    }
+  ]
+}
